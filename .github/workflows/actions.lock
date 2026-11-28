@@ -8,6 +8,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
         - 'ruby/setup-ruby@v1.344.0'
+    '.github/workflows/dependabot-auto-merge.yml': []
     '.github/workflows/pages.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
