@@ -7,7 +7,7 @@ workflows:
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/dependabot-auto-merge.yml': []
     '.github/workflows/pages.yml':
         - 'actions/cache@v6.1.0'
@@ -16,7 +16,7 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -57,8 +57,8 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-    'ruby/setup-ruby@v1.347.0':
-        ref: 'v1.347.0'
-        commit: 'sha1-dded702b094698505298fa97dd589e6cd7f0db38'
+    'ruby/setup-ruby@v1.348.0':
+        ref: 'v1.348.0'
+        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
