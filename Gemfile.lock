@@ -159,16 +159,16 @@ GEM
       racc
     ruby-progressbar (1.13.0)
     safe_yaml (1.0.5)
-    sass-embedded (1.108.2)
+    sass-embedded (1.109.0)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
-    sass-embedded (1.108.2-arm-linux-gnueabihf)
+    sass-embedded (1.109.0-arm-linux-gnueabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (1.108.2-arm-linux-musleabihf)
+    sass-embedded (1.109.0-arm-linux-musleabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (1.108.2-arm64-darwin)
+    sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
-    sass-embedded (1.108.2-x86_64-linux-gnu)
+    sass-embedded (1.109.0-x86_64-linux-gnu)
       google-protobuf (~> 4.31)
     terminal-table (3.0.2)
       unicode-display_width (>= 1.1.1, < 3)
@@ -278,11 +278,11 @@ CHECKSUMS
   rubocop-ast (1.54.0) sha256=11f7cadec54e593e905b1bb78f2b28bdd4b8e13b34cb82fe49c876e3dd5008c1
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   safe_yaml (1.0.5) sha256=a6ac2d64b7eb027bdeeca1851fe7e7af0d668e133e8a88066a0c6f7087d9f848
-  sass-embedded (1.108.2) sha256=d3df2784ab3195aae3c5893a7dabe985d191cae4210868f99774d0f5ae7b97af
-  sass-embedded (1.108.2-arm-linux-gnueabihf) sha256=de55d4296132b44399a615dd7b676589bb1c546496683e746ccc3559412ef62e
-  sass-embedded (1.108.2-arm-linux-musleabihf) sha256=3404e087506d9ec30ab417f6f3b7a444d99e781d8b197c7ecfef90769b095cc6
-  sass-embedded (1.108.2-arm64-darwin) sha256=08d38ac71e9b6fcb651efeb40c7a27394357d8a044e19f620712a410f68c2c03
-  sass-embedded (1.108.2-x86_64-linux-gnu) sha256=797f7128c5cb11e527e390c2a8dbbdee09832e43b754f2c2ce7f691e27fec75d
+  sass-embedded (1.109.0) sha256=fb67b177edf46a2ccabf28089a559b6199a24c92fcf4a4f317275f53baad6412
+  sass-embedded (1.109.0-arm-linux-gnueabihf) sha256=41a254539384978057ce59902b439989c9b6a3dcf350da310512c67dce0d10d3
+  sass-embedded (1.109.0-arm-linux-musleabihf) sha256=ff4d1efe957abc8bf46dce04f1f832f6bd11ae484f60a14c8c0cee023d0d530c
+  sass-embedded (1.109.0-arm64-darwin) sha256=200cddff1a57168386325a13c4978b7e73950c8b98a080f35e01a05d44b84a89
+  sass-embedded (1.109.0-x86_64-linux-gnu) sha256=df1ce21d3791a616456c31b29c63379b679eed65fe0f7b65c3e4906f0be387f7
   terminal-table (3.0.2) sha256=f951b6af5f3e00203fb290a669e0a85c5dd5b051b3b023392ccfd67ba5abae91
   ttfunk (1.8.0) sha256=a7cbc7e489cc46e979dde04d34b5b9e4f5c8f1ee5fc6b1a7be39b829919d20ca
   typhoeus (1.8.0) sha256=c196d607908bc3350a191af673c24cf3ce6052c5ab0f6d485e55b3b36a28b421
