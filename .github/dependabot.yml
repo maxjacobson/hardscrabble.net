@@ -1,9 +1,11 @@
 version: 2
 updates:
-- package-ecosystem: bundler
+- package-ecosystem: "bundler"
+    allow:
+      - dependency-type: "all"
   directory: "/"
   schedule:
-    interval: daily
+    interval: "daily"
     time: "10:00"
   open-pull-requests-limit: 10
 - package-ecosystem: "github-actions"
@@ -12,6 +14,8 @@ updates:
     interval: "daily"
     time: "10:00"
 - package-ecosystem: "npm"
+    allow:
+      - dependency-type: "all"
   directory: "/"
   schedule:
     interval: "daily"
