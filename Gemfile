@@ -11,6 +11,8 @@ gem "kramdown-parser-gfm"
 gem "logger"
 gem "rubocop"
 
+gem "eventmachine", github: "eventmachine/eventmachine"
+
 group :development do
   gem "html-proofer"
 end
